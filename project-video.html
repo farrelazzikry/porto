@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project View</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a1a1a;
+            color: #ffffff;
+        }
+    </style>
+</head>
+
+<body class="min-h-screen flex flex-col justify-between p-6 md:p-10 box-border">
+
+    <!-- HEADER -->
+    <header class="flex justify-between items-start w-full relative z-20">
+        <a href="index.html" class="text-sm md:text-base font-bold tracking-tight hover:text-gray-400">aisssssati</a>
+        <a href="index.html" class="text-sm md:text-base font-bold tracking-tight hover:text-gray-400">aisssssati</a>
+    </header>
+
+    <!-- MAIN CONTENT (VIDEO SEMBARANG) -->
+    <main class="flex-grow flex flex-col items-center justify-center w-full max-w-6xl mx-auto py-12">
+        <div class="w-full px-4 md:px-12 mb-6">
+            <video controls autoplay loop muted playsinline
+                class="w-full h-auto max-h-[65vh] object-cover bg-black rounded shadow-lg">
+                <!-- Dummy video yang disediakan w3schools untuk testing -->
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        <h1
+            class="text-4xl md:text-6xl lg:text-8xl font-black tracking-tighter uppercase leading-none text-center mt-4">
+            MUSIC VIDEO
+        </h1>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="flex justify-between items-end w-full relative z-20">
+        <div class="text-3xl md:text-4xl leading-none font-black pb-1">*</div>
+        <a href="index.html" class="flex flex-col gap-[6px] w-8 md:w-10 group cursor-pointer">
+            <span class="block h-[3px] md:h-[4px] w-full bg-white group-hover:opacity-70"></span>
+            <span class="block h-[3px] md:h-[4px] w-full bg-white group-hover:opacity-70"></span>
+            <span class="block h-[3px] md:h-[4px] w-full bg-white group-hover:opacity-70"></span>
+        </a>
+    </footer>
+</body>
+
+</html>
