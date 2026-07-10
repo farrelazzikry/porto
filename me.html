@@ -5,7 +5,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Me - aisssssati</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Pastikan plugin container-queries tetap ada di sini -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&display=swap');
 
@@ -31,41 +32,43 @@
             class="text-sm md:text-base font-bold tracking-tight lowercase hover:text-gray-400 transition-colors">aisssssati</a>
     </header>
 
-    <!-- MAIN CONTENT (EDITORIAL LAYOUT) -->
-    <main class="flex-grow flex flex-col justify-center items-center relative w-full h-full mt-8 md:mt-0">
+    <!-- MAIN CONTENT (SCALABLE EDITORIAL LAYOUT) -->
+    <main class="flex-grow flex flex-col justify-center items-center w-full relative z-10">
 
-        <!-- Wrapper Canvas buat naro elemen secara absolut -->
-        <div class="relative w-full max-w-6xl h-full max-h-[600px]">
+        <!-- 
+          Canvas Utama (Artboard).
+          Class @container bikin elemen di dalamnya nyesuain ukuran kanvas ini,
+          bukan nyesuain ukuran layar. Jadi di HP cuma akan "mengecil" (scale down).
+        -->
+        <div class="relative w-full max-w-[1100px] aspect-[4/3] md:aspect-[16/9] @container mx-auto">
 
-            <!-- Foto Portrait (z-0 biar letaknya di bawah teks) -->
-            <div
-                class="absolute top-[25%] md:top-[30%] left-[5%] md:left-[12%] w-[120px] md:w-[220px] aspect-[3/4] z-0">
+            <!-- Foto Portrait -->
+            <!-- Posisi foto digeser sedikit ke kiri (left 15%) dari teks (left 20%) biar tumpang tindihnya pas -->
+            <div class="absolute top-[28%] left-[15%] w-[18%] aspect-[3/4] z-0">
                 <img alt="Portrait" class="w-full h-full object-cover grayscale contrast-125 brightness-90"
                     src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeWoNewRNQT-j1yD0FnkoNRgEkUPF3YbLzIlJl6ToqX-X5wGrw3q8khMpVBunmmXf56BnnwTrq5d8cHqgjktuA-Ntz3HX5Ff_zi27zwLY7RlzqXoREjDAYkvVGLDUZKEAeRYB3VfC0RocIkYxMyaBmbqNG_g92WhnPKuHSntbQzHoZp0FplsRFW659eKQwpbOuL7j0jvRhay5abB7P_WlWXZS-nAB4SFYcPSL1iEPTo0xrfSrwc6Y11U6HZnMP7ZUyGrE"
                     style="object-position: center 20%;" />
             </div>
 
-            <!-- Nama Utama (z-10 biar nimpa foto) -->
+            <!-- Menggunakan text-[...cqi] biar ukuran font nge-lock sama proporsi kanvas -->
             <h1
-                class="absolute top-[18%] md:top-[20%] left-[10%] md:left-[18%] text-4xl sm:text-6xl md:text-[5.5rem] lg:text-[6.5rem] font-black uppercase tracking-tighter leading-none z-10 whitespace-nowrap">
+                class="absolute top-[20%] left-[20%] text-[7.5cqi] font-black uppercase tracking-tighter leading-none z-10 whitespace-nowrap">
                 SAINT ISSER AISSATI
             </h1>
 
             <!-- Angka (161205 & 20) -->
-            <div class="absolute top-[45%] md:top-[48%] right-[10%] md:right-[15%] flex flex-col items-end z-10">
-                <span
-                    class="text-4xl sm:text-6xl md:text-[5.5rem] lg:text-[6.5rem] font-black tracking-tighter leading-none">
+            <div class="absolute top-[48%] left-[63%] flex flex-col items-start z-10">
+                <span class="text-[7.5cqi] font-black tracking-tighter leading-none">
                     161205
                 </span>
-                <span
-                    class="text-4xl sm:text-6xl md:text-[5.5rem] lg:text-[6.5rem] font-black tracking-tighter leading-none mt-2 md:mt-4">
+                <span class="text-[7.5cqi] font-black tracking-tighter leading-none mt-[1.5cqi]">
                     20
                 </span>
             </div>
 
             <!-- Gelar (Bachelor Degree) -->
             <h2
-                class="absolute bottom-[25%] md:bottom-[15%] left-[20%] md:left-[25%] text-4xl sm:text-6xl md:text-[5.5rem] lg:text-[6.5rem] font-black tracking-tighter leading-none z-10 whitespace-nowrap">
+                class="absolute bottom-[15%] left-[23%] text-[7.5cqi] font-black tracking-tighter leading-none z-10 whitespace-nowrap">
                 Bachelor Degree
             </h2>
 
