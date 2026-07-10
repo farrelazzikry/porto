@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Me - aisssssati</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a1a1a;
+            color: #ffffff;
+        }
+
+        ::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+
+<body class="h-screen w-screen flex flex-col justify-between p-6 md:p-10 box-border overflow-hidden relative">
+
+    <!-- HEADER -->
+    <header class="flex justify-between items-start w-full relative z-20">
+        <a href="index.html"
+            class="text-sm md:text-base font-bold tracking-tight lowercase hover:text-gray-400 transition-colors">aisssssati</a>
+        <a href="index.html"
+            class="text-sm md:text-base font-bold tracking-tight lowercase hover:text-gray-400 transition-colors">aisssssati</a>
+    </header>
+
+    <!-- MAIN CONTENT (EDITORIAL LAYOUT) -->
+    <main class="flex-grow flex flex-col justify-center items-center relative w-full h-full mt-8 md:mt-0">
+
+        <!-- Wrapper Canvas buat naro elemen secara absolut -->
+        <div class="relative w-full max-w-6xl h-full max-h-[600px]">
+
+            <!-- Foto Portrait (z-0 biar letaknya di bawah teks) -->
+            <div
+                class="absolute top-[25%] md:top-[30%] left-[5%] md:left-[12%] w-[120px] md:w-[220px] aspect-[3/4] z-0">
+                <img alt="Portrait" class="w-full h-full object-cover grayscale contrast-125 brightness-90"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeWoNewRNQT-j1yD0FnkoNRgEkUPF3YbLzIlJl6ToqX-X5wGrw3q8khMpVBunmmXf56BnnwTrq5d8cHqgjktuA-Ntz3HX5Ff_zi27zwLY7RlzqXoREjDAYkvVGLDUZKEAeRYB3VfC0RocIkYxMyaBmbqNG_g92WhnPKuHSntbQzHoZp0FplsRFW659eKQwpbOuL7j0jvRhay5abB7P_WlWXZS-nAB4SFYcPSL1iEPTo0xrfSrwc6Y11U6HZnMP7ZUyGrE"
+                    style="object-position: center 20%;" />
+            </div>
+
+            <!-- Nama Utama (z-10 biar nimpa foto) -->
+            <h1
+                class="absolute top-[18%] md:top-[20%] left-[10%] md:left-[18%] text-4xl sm:text-6xl md:text-[5.5rem] lg:text-[6.5rem] font-black uppercase tracking-tighter leading-none z-10 whitespace-nowrap">
+                SAINT ISSER AISSATI
+            </h1>
+
+            <!-- Angka (161205 & 20) -->
+            <div class="absolute top-[45%] md:top-[48%] right-[10%] md:right-[15%] flex flex-col items-end z-10">
+                <span
+                    class="text-4xl sm:text-6xl md:text-[5.5rem] lg:text-[6.5rem] font-black tracking-tighter leading-none">
+                    161205
+                </span>
+                <span
+                    class="text-4xl sm:text-6xl md:text-[5.5rem] lg:text-[6.5rem] font-black tracking-tighter leading-none mt-2 md:mt-4">
+                    20
+                </span>
+            </div>
+
+            <!-- Gelar (Bachelor Degree) -->
+            <h2
+                class="absolute bottom-[25%] md:bottom-[15%] left-[20%] md:left-[25%] text-4xl sm:text-6xl md:text-[5.5rem] lg:text-[6.5rem] font-black tracking-tighter leading-none z-10 whitespace-nowrap">
+                Bachelor Degree
+            </h2>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="flex justify-between items-end w-full relative z-20">
+        <div class="text-2xl md:text-3xl leading-none font-black pb-1 cursor-default">*</div>
+        <a href="index.html" aria-label="Menu"
+            class="flex gap-[4px] h-6 group cursor-pointer hover:opacity-70 transition-opacity">
+            <span class="block w-[3px] md:w-[4px] h-full bg-white"></span>
+            <span class="block w-[3px] md:w-[4px] h-full bg-white"></span>
+            <span class="block w-[3px] md:w-[4px] h-full bg-white"></span>
+        </a>
+    </footer>
+
+</body>
+
+</html>
